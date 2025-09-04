@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>McDonald Muyiwa-Ojo | Portfolio</title>
+  <style>
+    :root {
+      --bg-color: #f8fafc;
+      --text-color: #0f172a;
+      --card-bg: #e2e8f0;
+      --accent: #3b82f6;
+      --secondary: #6366f1;
+    }
+
+    body.dark {
+      --bg-color: #0f172a;
+      --text-color: #f8fafc;
+      --card-bg: #1e293b;
+      --accent: #38bdf8;
+      --secondary: #6366f1;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: var(--bg-color);
+      color: var(--text-color);
+      line-height: 1.6;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    header {
+      background: linear-gradient(90deg, var(--accent), var(--secondary));
+      padding: 3rem 2rem;
+      text-align: center;
+      color: #fff;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 0.5rem;
+    }
+
+    nav {
+      background: var(--card-bg);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav .links {
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    nav a {
+      color: var(--text-color);
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    nav button {
+      background: var(--accent);
+      border: none;
+      color: #fff;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    nav button:hover {
+      background: #2563eb;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 3rem auto;
+      padding: 0 1.5rem;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      border-bottom: 3px solid var(--accent);
+      display: inline-block;
+      padding-bottom: 0.2rem;
+    }
+
+    .skills,
+    .projects,
+    .experience,
+    .education {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--card-bg);
+      padding: 1.5rem;
+      border-radius: 10px;
+      transition: transform 0.3s, background 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .project a {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.5rem 1rem;
+      background: #fff;
+      color: var(--accent);
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    body.dark .project a {
+      background: #1e293b;
+      color: #fff;
+    }
+
+    .project a:hover {
+      background: var(--text-color);
+      color: #fff;
+    }
+
+    #contact p, #contact a {
+      font-size: 1.1rem;
+    }
+
+    footer {
+      background: var(--card-bg);
+      text-align: center;
+      padding: 2rem;
+      margin-top: 3rem;
+      color: var(--text-color);
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.9rem;
+      }
+      nav .links {
+        flex-direction: column;
+        gap: 0.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>McDonald Muyiwa-Ojo</h1>
+    <p>Aspiring Software Developer | Kotlin • Web Dev • Data</p>
+  </header>
+
+  <nav>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <button id="modeToggle">🌙 Dark Mode</button>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a passionate tech enthusiast with experience in software development, 
+      Android apps (Kotlin), web development, and data visualization. I have 
+      explored machine learning for cryptocurrency prediction and enjoy building 
+      projects that solve real-world problems.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card">Kotlin (Android Development)</div>
+      <div class="card">HTML, CSS, JavaScript</div>
+      <div class="card">Excel & Power BI</div>
+      <div class="card">Machine Learning Basics</div>
+      <div class="card">Git & GitHub</div>
+      <div class="card">Networking & LAN</div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="experience">
+      <div class="card">
+        <h3>Management Information Center</h3>
+        <p>Worked on data entry using Excel & Power BI, and web development with HTML.</p>
+      </div>
+      <div class="card">
+        <h3>Lead City University (IT Department)</h3>
+        <p>Gained experience in networking, LAN setups, and web development projects.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="education">
+      <div class="card">
+        <h3>Ajayi Crowther University</h3>
+        <p>Bachelor’s in Computer Science </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card project">
+        <h3>Cryptocurrency Prediction System</h3>
+        <p>Using API's predict crypto trends.</p>
+        <a href="https://predictcrypto.vercel.app/" target="_blank">View Live</a>
+      </div>
+      <div class="card project">
+        <h3>Portfolio Website</h3>
+        <p>A professional website to showcase my CV, skills, and projects.</p>
+        <a href="https://mcdonald-portfolio.vercel.app" target="_blank">View Live</a>
+      </div>
+     
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:oreoluwamuyiwaojo@gmail.com">oreoluwamuyiwaojo@gmail.com</a></p>
+    <p>GitHub: <a href="https://github.com/mcdonaldore" target="_blank">github.com/mcdonaldore</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/mcdonald-muyiwa-ojo-302b58226" target="_blank">linkedin.com/in/mcdonald-muyiwa-ojo</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 McDonald Muyiwa-Ojo | Built with ❤️</p>
+    <p><a href="#top">Back to top ↑</a></p>
+  </footer>
+
+  <script>
+    // Toggle Light/Dark Mode
+    const toggleBtn = document.getElementById("modeToggle");
+    const body = document.body;
+
+    toggleBtn.addEventListener("click", () => {
+      body.classList.toggle("dark");
+      toggleBtn.textContent = body.classList.contains("dark") 
+        ? "☀️ Light Mode" 
+        : "🌙 Dark Mode";
+    });
+  </script>
+</body>
+</html>
